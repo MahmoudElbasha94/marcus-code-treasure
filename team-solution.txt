@@ -1,10 +1,15 @@
-TEAM NAME: [Enter team name]
-CHALLENGE 1: 
-CHALLENGE 2: 
-CHALLENGE 3: 
-CHALLENGE 4: 
-CHALLENGE 5: 
-CHALLENGE 6: 
-COORDINATES: 
-DECODED MESSAGE:
-COMPLETION TIME:
+TEAM NAME: [Fork Force]
+CHALLENGE 1: 7135
+CHALLENGE 2: 2
+CHALLENGE 3: 9
+CHALLENGE 4: 3
+CHALLENGE 5: 8
+CHALLENGE 6: The hidden file for Challenge 6 isn’t showing in our cloned repo because
+             .gitignore excludes *.secret files, so the file was never committed and doesn’t
+              exist in the repository history.
+COORDINATES: 71352938
+DECODED MESSAGE: 
+                The truth is not in the coordinates
+                The real TrustValut is your ability to work as a team
+                Congrats! You've learned Git and collaboration!
+COMPLETION TIME: 21:40
